@@ -99,19 +99,18 @@
   .menu-share svg{width:18px;height:18px;fill:currentColor}.share-track{display:inline-grid;place-items:center;width:36px;height:36px;border:1px solid #c5161d;border-radius:50%;background:#fff;color:#a70d13;cursor:pointer;flex:none}.share-track:hover{background:#c5161d;color:#fff}.share-track svg{width:17px;height:17px;fill:currentColor}.track-actions{display:flex;align-items:center;gap:9px}.detail-card .track-actions{justify-content:flex-end}.menu-share{min-width:44px}.menu-share:hover{background:#f7c400!important;color:#2c2118!important}
   .follow-panel{margin:24px 0 12px;padding:20px;border:1px solid #ead9be;border-radius:12px;background:#fff;box-shadow:0 8px 24px #59301612;text-align:center}.follow-panel h2{margin:0 0 5px;color:#a70d13;font-size:20px}.follow-panel p{margin:0;color:#705d4b}.follow-panel .socials{justify-content:center;margin:14px 0 0}
   
-    .site-head{height:160px;gap:5px}
-    .brand-lockup{width:min(1140px,calc(100% - 38px));display:flex;align-items:center;justify-content:space-between;gap:clamp(20px,5vw,72px)}
-    .brand-logo-left,.brand-logo-right{display:flex;align-items:center;justify-content:center;background:transparent;min-width:0;padding:0}
-    .brand-logo-left{flex:1;justify-content:flex-start}
-    .brand-logo-right{flex:0 0 auto}
-    .brand-image-left{width:min(440px,46vw);height:122px;object-fit:contain}
-    .brand-image-right{width:122px;height:122px;object-fit:contain}
-    @media(max-width:580px){.site-head{height:130px}.brand-lockup{width:calc(100% - 24px);gap:10px}.brand-image-left{width:min(260px,65vw);height:82px}.brand-image-right{width:78px;height:78px}.site-head p{font-size:10px}}
+    .site-head{height:auto!important;min-height:0;width:100%;padding:0;gap:0;overflow:hidden}
+    .brand-lockup{width:100vw;max-width:none;display:block;line-height:0;margin-left:calc(50% - 50vw)}
+    .brand-logo-left{display:block;width:100%;padding:0;background:transparent}
+    .brand-lockup .brand-image-left{display:block;width:100vw;max-width:none;height:auto;object-fit:cover}
+    .brand-logo-right{display:none}\n    .site-head p{display:none}
+    .site-head p{line-height:1.4;margin-top:5px}
+    @media(max-width:580px){.site-head{height:auto!important;padding:0}.brand-lockup{width:100vw;margin-left:calc(50% - 50vw)}.brand-lockup .brand-image-left{width:100vw;height:auto}}
 
   </style>
 </head>
 <body>
-  <header class="site-head" id="home"><div class="brand-lockup"><a class="brand-logo brand-logo-left" href="#home"><img class="brand-image brand-image-left" src="logo-website.png" alt="Chusse Saplaya.com"></a><a class="brand-logo brand-logo-right" href="#home"><img class="brand-image brand-image-right" src="logo.png" alt="Chusse Saplaya music logo"></a></div><p>Pakua sample za muziki bila kuingia · Chanika, Dar es Salaam</p></header>
+  <header class="site-head" id="home"><div class="brand-lockup"><a class="brand-logo brand-logo-left" href="#home"><img class="brand-image brand-image-left" src="logo-website.png" alt="Chusse Saplaya.com"></a></div></header>
 <nav class="site-menu"><div class="menu-inner"><a href="#home" id="homeMenu">HOME</a><a href="#library" data-menu-software="Virtual DJ">VIRTUAL DJ</a><a href="#library" data-menu-software="FL Studio All Edition">FL STUDIO ALL EDITION</a><a href="#library" data-menu-media="audio">AUDIO</a><a href="#library" data-menu-category="Singeli">SINGELI</a><a href="#library" data-menu-category="Hip-hop">HIP-HOP</a><a href="#library" data-menu-category="Bongo Fleva">BONGO FLEVA</a><a href="#library" data-menu-category="Amapiano">AMAPIANO</a><a href="#library" data-menu-category="Sound Effect">SOUND EFFECT</a><a href="#library" data-menu-media="archive">ALBUMU/EP</a><a href="#contact">WASILIANA</a><button class="menu-search share-site" type="button" aria-label="Shiriki tovuti" title="Shiriki tovuti" id="shareSite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77l-7.12-4.14a3.2 3.2 0 0 0 0-1.42l7.05-4.11A3 3 0 1 0 15 5c0 .24.03.47.08.69L8.03 9.8a3 3 0 1 0 0 4.4l7.12 4.15c-.05.2-.07.42-.07.65A2.92 2.92 0 1 0 18 16.08Z"/></svg></button><button class="menu-search" type="button" aria-label="Tafuta" id="focusSearch">⌕</button></div></nav>
   <main>
 
