@@ -278,9 +278,11 @@
         const softwareLabel = (t.software||[]).join(' · ') || 'Haijaainishwa';
         const dlCount = t.download_count || 0;
 
-        const preview = isExternal
-          ? `<p class="muted">Pakua faili kamili kupitia MediaFire ↓</p>`
-          : (t.media_type==='audio' ? `<audio controls preload="none" src="${esc(url)}"></audio>` : t.media_type==='video' ? `<video controls preload="none" src="${esc(url)}"></video>` : `<p class="muted">ZIP / RAR · Pakua ili kufungua</p>`);
+        const preview = !isExternal && t.media_type==='audio'
+          ? `<audio controls preload="none" src="${esc(url)}"></audio>`
+          : !isExternal && t.media_type==='video'
+          ? `<video controls preload="none" src="${esc(url)}"></video>`
+          : '';
 
         const dlLinkAttrs = requestedSampleId
           ? `href="${esc(downloadUrl)}" data-download-id="${esc(t.id)}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : `download="${esc(savedFileName)}"`}`
